@@ -16,6 +16,16 @@ I build robots that sense and navigate: LiDAR perception, aerial and ground robo
 | [Fuzzy Navigation](https://github.com/Fraulainee/webots_fuzzy) | 288-rule fuzzy controller for path planning |
 | [Go2 MuJoCo Controllers](https://github.com/Fraulainee/mujoco_examples) | Quadruped standing, trotting and driving |
 
+## Private & professional work
+
+The code for these is private.
+
+| Project | Overview | Tools |
+|---|---|---|
+| [Infraspex](https://infraspex.com/) web platform | Team member, contributing to its website and web app | JavaScript |
+| Road rutting inspection | Software for inspecting road rutting | Python |
+| Hygiene compliance monitoring | Mask, hairnet and handwash monitoring | Deep learning, IoT, JavaScript, Python, Raspberry Pi |
+
 ## Toolkit
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
